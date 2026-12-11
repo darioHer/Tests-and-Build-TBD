@@ -7,3 +7,5 @@ class Calculator:
     def suma(self, a: int, b: int) -> int:
         """Retorna la suma de dos números."""
         return a + b
+
+# prueba de branch protection (Lab Parte 1)
