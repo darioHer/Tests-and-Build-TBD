@@ -81,3 +81,24 @@ Commit -> Pull Request -> CI (GitHub Actions: ruff + pytest) -> Code Review -> M
 - Conectar auto-deploy de `main` a Render con Health Check `/health` (Taller 3).
 - Integrar SDK de ConfigCat con variable de entorno `CONFIGCAT_SDK_KEY` (Taller 3).
 - Formalizar Definition of Ready (DoR) y re-slicear la historia `#4` (Taller 4).
+
+
+---
+
+## 5. Definition of Ready (DoR) para TBD (Actualización Taller 4)
+- [x] Sliceada para integrarse a `main` en <= 1 día.
+- [x] Criterios de aceptación verificables en producción/staging.
+- [x] Feature Toggle definido con nombre técnico (si aplica).
+- [x] Sin dependencias bloqueantes externas.
+- [x] Estrategia de pruebas automáticas acordada por el equipo.
+
+## 6. Planificación Orientada a Flujo (Taller 4)
+- **Sprint Goal:** *"Al final del sprint los usuarios podrán multiplicar y dividir en la calculadora, aunque el historial continúe detrás de toggle."*
+- **Día 1–2:** Integración de Incremento 1 (`#8` Multiplicación).
+- **Día 3–4:** Integración de Incremento 2 (`#9` División con validación de cero).
+- **Día 5+:** Integración de Incremento 3 (`#10` Historial y limpieza de toggles).
+
+## 7. Acuerdos de Cierre y Acciones Próximo Sprint (Taller 4)
+- **Acción 1:** Evaluar toda historia nueva contra los 4 criterios de TBD antes de Planning.
+- **Acción 2:** Redactar el Sprint Goal desacoplando despliegue técnico de liberación al usuario.
+- **Acción 3:** Si una rama/incremento supera 24 horas sin integrarse, detener tareas nuevas para ayudar a re-slicear o revisar el PR.
