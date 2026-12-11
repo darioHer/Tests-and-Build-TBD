@@ -102,3 +102,26 @@ Commit -> Pull Request -> CI (GitHub Actions: ruff + pytest) -> Code Review -> M
 - **Acción 1:** Evaluar toda historia nueva contra los 4 criterios de TBD antes de Planning.
 - **Acción 2:** Redactar el Sprint Goal desacoplando despliegue técnico de liberación al usuario.
 - **Acción 3:** Si una rama/incremento supera 24 horas sin integrarse, detener tareas nuevas para ayudar a re-slicear o revisar el PR.
+
+
+---
+
+## 8. Ceremonias de Cierre y Política de Liberación Segura (Playbook v3.0 — Taller 6)
+
+### Formato oficial del Sprint Review (CD + TBD)
+1. Problema de usuario que resuelve el incremento.
+2. Estado actual (100% activo o detrás de Feature Toggle).
+3. Demo en vivo sobre el entorno desplegado (Render + conmutación ON/OFF en ConfigCat).
+4. Evidencia técnica / métrica de valor.
+5. Validación directa con el PO/Stakeholder antes de escalar el rollout.
+
+### Formato oficial de la Sprint Retrospective
+- Inspección obligatoria de 3 ejes: **Salud del Pipeline** (CI, deploys, rollbacks), **Disciplina TBD** (integraciones diarias, ramas < 24h, toggles) y **Flujo de Valor** (Lead Time).
+- Dinámica en Miro con 4 columnas (🟢 Funciona bien, 🟡 Fricción, 🔴 Rompió el flujo, 🚀 Máximo 3 acciones concretas).
+
+### Política de Liberación Segura
+- Rollout progresivo obligatorio: **Interno -> Canary 10% -> 50% -> 100%** (nunca activar a usuarios externos en viernes sin guardia ni sin métricas de HTTP 5xx y latencia).
+- **Kill Switch / Rollback:** Si los errores superan 1% o falla `/health`, apagar el Feature Toggle en ConfigCat (< 60 segundos, sin redeploy).
+- **Higiene de Toggles:** Limpiar todo toggle que lleve > 30 días al 100%.
+
+**Checklist de Fase 1 -> ✅ 100% Cerrado (Playbook v3.0 Oficial)**
